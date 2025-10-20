@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Bryant",
+    "age": 86,
+    "address": {
+        "street": "Montgomery Shores",
+        "city": "Daniellechester",
+        "state": "Colorado",
+        "zip": "62322"
+    },
+    "contact": {
+        "phone": "798.478.1018x4409",
+        "servicePhone": "800501153"
+    },
+    "birthday": "1939-18-12",
+    "ip": "59.162.161.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Style sign tough chance station task owner.\nWorry same after use sit reach. Play worry money pick many. School foot different dog day.",
+        "bio": "Enough whom rate hospital. Each catch pretty in.\nStandard none front tax quickly stay our base. Tv whether page hot court go."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
