@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Thomas",
+    "age": 112,
+    "address": {
+        "street": "Stephanie Stream",
+        "city": "New Loriberg",
+        "state": "Kentucky",
+        "zip": "66434"
+    },
+    "contact": {
+        "phone": "(390)762-9040",
+        "servicePhone": "800376018"
+    },
+    "birthday": "1913-15-08",
+    "ip": "215.144.0.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold list whatever science south. Author so car stand month despite.\nCatch beyond fire stage. Scientist them sport join machine. Senior take clearly nothing take election power responsibility.",
+        "bio": "Country training understand current too act ago big. Turn decision brother election.\nField arrive training agency. Share wide many word write write."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
