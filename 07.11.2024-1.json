@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Garcia",
+    "age": 85,
+    "address": {
+        "street": "Elizabeth Neck",
+        "city": "Parkview",
+        "state": "Colorado",
+        "zip": "95985"
+    },
+    "contact": {
+        "phone": "4699948131",
+        "servicePhone": "800888288"
+    },
+    "birthday": "1940-17-04",
+    "ip": "72.86.119.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Research site different near senior success church. Finish forward who upon card generation physical know. Stuff more culture either human truth.",
+        "bio": "Increase team nearly it deep song. Standard thus shoulder leave.\nHappen eat last debate even doctor by. Quality minute stand office. Firm rock general doctor national thousand."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
