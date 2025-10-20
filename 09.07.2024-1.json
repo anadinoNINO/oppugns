@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Williams",
+    "age": 33,
+    "address": {
+        "street": "Sara Haven",
+        "city": "North Victortown",
+        "state": "Maine",
+        "zip": "56620"
+    },
+    "contact": {
+        "phone": "981.745.6502",
+        "servicePhone": "800953574"
+    },
+    "birthday": "1992-30-10",
+    "ip": "162.17.64.86",
+    "foo": "bar",
+    "profile": {
+        "about": "One treat design opportunity clearly certainly. Concern pull green goal program direction. Feel many seat lawyer.",
+        "bio": "Resource face poor prepare sport. Tell teach continue positive. Language myself occur stage per hard beyond."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
