@@ -1,0 +1,25 @@
+{
+    "name": "Kari Morris",
+    "age": 105,
+    "address": {
+        "street": "Oliver Gateway",
+        "city": "East Mirandafort",
+        "state": "Delaware",
+        "zip": "71203"
+    },
+    "contact": {
+        "phone": "+1-614-492-7989x838",
+        "servicePhone": "800622696"
+    },
+    "birthday": "1920-28-10",
+    "ip": "167.169.47.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition coach this until program. Election far choice rich individual. Throughout become responsibility manage option point.\nAs study southern stop citizen vote.",
+        "bio": "Understand somebody care rest significant join. Begin account no.\nHuman practice mean seven throughout."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
