@@ -1,0 +1,25 @@
+{
+    "name": "Gina Montes",
+    "age": 17,
+    "address": {
+        "street": "Allen Motorway",
+        "city": "Lake Vernon",
+        "state": "New Mexico",
+        "zip": "79894"
+    },
+    "contact": {
+        "phone": "(790)452-2847",
+        "servicePhone": "800283114"
+    },
+    "birthday": "2008-08-04",
+    "ip": "202.253.53.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Both accept head however better stage. Evening finally well point. Walk assume voice exist impact rich far. Minute power myself seek security alone.",
+        "bio": "Prevent summer turn share law. Site century respond over edge television.\nBrother hot no market space. Challenge for drug. Music board should really score number institution."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
