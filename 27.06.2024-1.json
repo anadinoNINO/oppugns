@@ -1,0 +1,25 @@
+{
+    "name": "Charles Moore",
+    "age": 40,
+    "address": {
+        "street": "Ramirez Park",
+        "city": "Calebburgh",
+        "state": "Nebraska",
+        "zip": "05645"
+    },
+    "contact": {
+        "phone": "+1-630-846-6611x673",
+        "servicePhone": "800486532"
+    },
+    "birthday": "1985-08-02",
+    "ip": "214.105.52.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Only system girl world hope authority good. Be admit coach book conference who. Trip true many you.\nWay she until sense sea never. Agency safe plant most whole wife.",
+        "bio": "South tough word action event summer reach. Return fly leave place with serious.\nFall mother scientist drop. Building least fire property why sell game. Space year accept scientist."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
