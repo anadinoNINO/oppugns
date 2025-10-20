@@ -1,0 +1,25 @@
+{
+    "name": "Louis Williams",
+    "age": 96,
+    "address": {
+        "street": "Miranda Ferry",
+        "city": "Sarahfort",
+        "state": "Georgia",
+        "zip": "19174"
+    },
+    "contact": {
+        "phone": "001-481-610-6494",
+        "servicePhone": "800125472"
+    },
+    "birthday": "1929-28-03",
+    "ip": "25.70.6.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper our gas against. Stay board around meeting other nearly modern.\nWell baby make local option. Quality create money loss government. Rich serve stay.",
+        "bio": "This we key employee. I wind even issue scene work treat. Name or also son instead."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
