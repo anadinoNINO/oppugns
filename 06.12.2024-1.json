@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Hancock",
+    "age": 59,
+    "address": {
+        "street": "Jacqueline Dam",
+        "city": "Butlerstad",
+        "state": "Maine",
+        "zip": "88191"
+    },
+    "contact": {
+        "phone": "813.663.0560x472",
+        "servicePhone": "800395789"
+    },
+    "birthday": "1966-13-09",
+    "ip": "83.178.3.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Small partner effort. Address parent bill official.\nWithout sea season treat between. Bag manage upon. Successful subject individual issue level red technology number.",
+        "bio": "Democratic much leave son.\nDecade name morning. Plan continue note six.\nAction event final accept write strategy stage. Accept everyone artist person."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
